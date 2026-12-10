@@ -50,7 +50,10 @@ function needsParticleDevices(argv){
 		return false;
 	}
 
-	if (argv.includes('--grep') && argv.includes('@device') && argv.includes('--invert')){
+	// mocha <12 passes `--grep @device`; mocha >=12 passes `--grep=@device`
+	const grepsDevice = argv.includes('--grep=@device') || (argv.includes('--grep') && argv.includes('@device'));
+
+	if (grepsDevice && argv.includes('--invert')){
 		return false;
 	}
 
