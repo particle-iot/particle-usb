@@ -69,14 +69,14 @@ describe('NetworkDevice', () => {
 				'ipv6Config': {
 					'dns': [
 						{
-							'address': Buffer.from([2, 1, 4, 3, 6, 5, 8, 7, 10, 9, 12, 11, 14, 13, 15])
+							'address': Buffer.from([2, 1, 4, 3, 6, 5, 8, 7, 10, 9, 12, 11, 14, 13, 16, 15])
 						}
 					],
 					'addresses': [
 						{
 							'address': {
 								'v6': {
-									'address': Buffer.from([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15])
+									'address': Buffer.from([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16])
 								}
 							},
 							'prefixLength': 24
@@ -102,9 +102,9 @@ describe('NetworkDevice', () => {
 					'source': 'UNKNOWN'
 				},
 				'ipv6Config': {
-					'addresses': ['0001:0203:0405:0607:0809:0a0b:0c0d:0e0f/24'],
+					'addresses': ['0102:0304:0506:0708:090a:0b0c:0d0e:0f10/24'],
 					'gateway': undefined,
-					'dns': ['0002:0104:0306:0508:070a:090c:0b0e:0d0f'],
+					'dns': ['0201:0403:0605:0807:0a09:0c0b:0e0d:100f'],
 					'source': 'UNKNOWN'
 				},
 				'mtu': 1500,
