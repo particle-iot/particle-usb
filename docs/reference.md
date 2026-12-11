@@ -2,232 +2,233 @@
 
 ### Table of Contents
 
--   [CellularDevice][1]
-    -   [Parameters][2]
--   [CloudConnectionStatus][3]
-    -   [DISCONNECTED][4]
-    -   [CONNECTING][5]
-    -   [CONNECTED][6]
-    -   [DISCONNECTING][7]
--   [ServerProtocol][8]
-    -   [TCP][9]
-    -   [UDP][10]
--   [CloudDevice][11]
-    -   [Parameters][12]
--   [config][13]
-    -   [Parameters][14]
--   [PollingPolicy][15]
-    -   [DEFAULT][16]
-        -   [Parameters][17]
--   [DeviceBase][18]
-    -   [Parameters][19]
-    -   [open][20]
-        -   [Parameters][21]
-    -   [close][22]
-        -   [Parameters][23]
-    -   [sendControlRequest][24]
-        -   [Parameters][25]
-    -   [reset][26]
-    -   [isOpen][27]
-    -   [id][28]
-    -   [firmwareVersion][29]
-    -   [type][30]
-    -   [platformId][31]
-    -   [vendorId][32]
-    -   [productId][33]
-    -   [isInDfuMode][34]
-    -   [usbDevice][35]
-    -   [quirks][36]
--   [BOOTLOADER][37]
--   [SYSTEM_PART][38]
--   [USER_PART][39]
--   [MONO_FIRMWARE][40]
--   [NCP_FIRMWARE][41]
--   [RADIO_STACK][42]
--   [FirmwareModule][43]
--   [FirmwareModuleStore][44]
--   [FirmwareModuleDisplayNames][45]
--   [DeviceMode][46]
-    -   [NORMAL][47]
-    -   [LISTENING][48]
--   [LogLevel][49]
-    -   [ALL][50]
-    -   [TRACE][51]
-    -   [INFO][52]
-    -   [WARN][53]
-    -   [ERROR][54]
-    -   [NONE][55]
--   [Device][56]
-    -   [getSerialNumber][57]
-        -   [Parameters][58]
-    -   [getDeviceId][59]
-        -   [Parameters][60]
-    -   [reset][61]
-        -   [Parameters][62]
-    -   [factoryReset][63]
-        -   [Parameters][64]
-    -   [enterDfuMode][65]
-        -   [Parameters][66]
-    -   [enterSafeMode][67]
-        -   [Parameters][68]
-    -   [enterListeningMode][69]
-        -   [Parameters][70]
-    -   [leaveListeningMode][71]
-        -   [Parameters][72]
-    -   [getDeviceMode][73]
-        -   [Parameters][74]
-    -   [startNyanSignal][75]
-        -   [Parameters][76]
-    -   [stopNyanSignal][77]
-        -   [Parameters][78]
-    -   [updateFirmware][79]
-        -   [Parameters][80]
-    -   [getFirmwareModule][81]
-        -   [Parameters][82]
-    -   [getAssetInfo][83]
-        -   [Parameters][84]
-    -   [getFirmwareModuleInfo][85]
-        -   [Parameters][86]
-    -   [hasModularFirmware][87]
-    -   [setFactoryFirmware][88]
-        -   [Parameters][89]
-    -   [getFactoryFirmware][90]
-    -   [readConfigData][91]
-        -   [Parameters][92]
-    -   [writeConfigData][93]
-        -   [Parameters][94]
-    -   [getConfigDataSize][95]
-    -   [readEeprom][96]
-        -   [Parameters][97]
-    -   [writeEeprom][98]
-        -   [Parameters][99]
-    -   [clearEeprom][100]
-    -   [getEepromSize][101]
-    -   [addLogHandler][102]
-        -   [Parameters][103]
-    -   [removeLogHandler][104]
-        -   [Parameters][105]
-    -   [getLogHandlers][106]
-    -   [unprotectDevice][107]
-        -   [Parameters][108]
-    -   [getProtectionState][109]
-    -   [getEnv][110]
-        -   [Properties][111]
-    -   [getEnv][112]
-        -   [Properties][113]
-    -   [getEnv][114]
-    -   [clearEnv][115]
-        -   [Properties][116]
-    -   [clearEnv][117]
-    -   [sendProtobufRequest][118]
-        -   [Parameters][119]
--   [UnprotectDeviceResult][120]
-    -   [Properties][121]
--   [GetProtectionStateResult][122]
-    -   [Properties][123]
--   [sinon][124]
--   [DfuError][125]
-    -   [Parameters][126]
--   [DfuseCommand][127]
--   [open][128]
--   [close][129]
--   [leave][130]
--   [enterSafeMode][131]
--   [clearSecurityModeOverride][132]
--   [getProtectionState][133]
--   [setAltSetting][134]
-    -   [Parameters][135]
--   [doDownload][136]
-    -   [Parameters][137]
--   [\_sendDnloadRequest][138]
-    -   [Parameters][139]
--   [\_getStatus][140]
--   [\_pollUntil][141]
-    -   [Parameters][142]
--   [\_clearStatus][143]
--   [\_parseMemoryDescriptor][144]
-    -   [Parameters][145]
--   [\_dfuseCommand][146]
-    -   [Parameters][147]
--   [\_getSegment][148]
-    -   [Parameters][149]
--   [\_getSectorStart][150]
-    -   [Parameters][151]
--   [\_getSectorEnd][152]
-    -   [Parameters][153]
--   [\_erase][154]
-    -   [Parameters][155]
--   [DeviceError][156]
-    -   [Parameters][157]
--   [NotFoundError][158]
-    -   [Parameters][159]
--   [NotAllowedError][160]
-    -   [Parameters][161]
--   [StateError][162]
-    -   [Parameters][163]
--   [TimeoutError][164]
-    -   [Parameters][165]
--   [MemoryError][166]
-    -   [Parameters][167]
--   [ProtocolError][168]
-    -   [Parameters][169]
--   [UsbError][170]
-    -   [Parameters][171]
--   [InternalError][172]
-    -   [Parameters][173]
--   [RequestError][174]
-    -   [Parameters][175]
--   [UsbStallError][176]
-    -   [Parameters][177]
--   [DeviceProtectionError][178]
-    -   [Parameters][179]
--   [UnsupportedDfuseCommandError][180]
-    -   [Parameters][181]
--   [Gen3Device][182]
-    -   [Parameters][183]
--   [LinuxDevice][184]
-    -   [getDeviceMode][185]
--   [NetworkStatus][186]
--   [convertInterfaceAddress][187]
-    -   [Parameters][188]
--   [convertIpv4Address][189]
-    -   [Parameters][190]
--   [convertIpv6Address][191]
-    -   [Parameters][192]
--   [NetworkDevice][193]
-    -   [Parameters][194]
--   [getDevices][195]
-    -   [Parameters][196]
--   [openDeviceById][197]
-    -   [Parameters][198]
--   [openNativeUsbDevice][199]
-    -   [Parameters][200]
--   [requestDevice][201]
-    -   [Parameters][202]
--   [getEdlDevices][203]
--   [fromProtobufEnum][204]
-    -   [Parameters][205]
--   [extractBits][206]
-    -   [Parameters][207]
--   [Result][208]
--   [messageForResultCode][209]
-    -   [Parameters][210]
--   [DEVICE_CLASSES][211]
--   [setDevicePrototype][212]
-    -   [Parameters][213]
--   [WifiAntenna][214]
--   [WifiSecurity][215]
--   [WifiCipher][216]
--   [EapMethod][217]
--   [WifiDeviceLegacy][218]
-    -   [Parameters][219]
--   [WiFiSecurity][220]
--   [WifiDevice][221]
-    -   [Parameters][222]
+*   [CellularDevice][1]
+    *   [Parameters][2]
+*   [CloudConnectionStatus][3]
+    *   [DISCONNECTED][4]
+    *   [CONNECTING][5]
+    *   [CONNECTED][6]
+    *   [DISCONNECTING][7]
+*   [ServerProtocol][8]
+    *   [TCP][9]
+    *   [UDP][10]
+*   [CloudDevice][11]
+    *   [Parameters][12]
+*   [config][13]
+    *   [Parameters][14]
+*   [PollingPolicy][15]
+    *   [DEFAULT][16]
+        *   [Parameters][17]
+*   [DeviceBase][18]
+    *   [Parameters][19]
+    *   [open][20]
+        *   [Parameters][21]
+    *   [close][22]
+        *   [Parameters][23]
+    *   [sendControlRequest][24]
+        *   [Parameters][25]
+    *   [reset][26]
+    *   [isOpen][27]
+    *   [id][28]
+    *   [firmwareVersion][29]
+    *   [type][30]
+    *   [platformId][31]
+    *   [vendorId][32]
+    *   [productId][33]
+    *   [isInDfuMode][34]
+    *   [usbDevice][35]
+    *   [quirks][36]
+*   [BOOTLOADER][37]
+*   [SYSTEM\_PART][38]
+*   [USER\_PART][39]
+*   [MONO\_FIRMWARE][40]
+*   [NCP\_FIRMWARE][41]
+*   [RADIO\_STACK][42]
+*   [FirmwareModule][43]
+*   [FirmwareModuleStore][44]
+*   [FirmwareModuleDisplayNames][45]
+*   [DeviceMode][46]
+    *   [NORMAL][47]
+    *   [LISTENING][48]
+*   [LogLevel][49]
+    *   [ALL][50]
+    *   [TRACE][51]
+    *   [INFO][52]
+    *   [WARN][53]
+    *   [ERROR][54]
+    *   [NONE][55]
+*   [Device][56]
+    *   [getSerialNumber][57]
+        *   [Parameters][58]
+    *   [getDeviceId][59]
+        *   [Parameters][60]
+    *   [reset][61]
+        *   [Parameters][62]
+    *   [factoryReset][63]
+        *   [Parameters][64]
+    *   [enterDfuMode][65]
+        *   [Parameters][66]
+    *   [enterSafeMode][67]
+        *   [Parameters][68]
+    *   [enterListeningMode][69]
+        *   [Parameters][70]
+    *   [leaveListeningMode][71]
+        *   [Parameters][72]
+    *   [getDeviceMode][73]
+        *   [Parameters][74]
+    *   [startNyanSignal][75]
+        *   [Parameters][76]
+    *   [stopNyanSignal][77]
+        *   [Parameters][78]
+    *   [updateFirmware][79]
+        *   [Parameters][80]
+    *   [getFirmwareModule][81]
+        *   [Parameters][82]
+    *   [getAssetInfo][83]
+        *   [Parameters][84]
+    *   [getFirmwareModuleInfo][85]
+        *   [Parameters][86]
+    *   [hasModularFirmware][87]
+    *   [setFactoryFirmware][88]
+        *   [Parameters][89]
+    *   [getFactoryFirmware][90]
+    *   [readConfigData][91]
+        *   [Parameters][92]
+    *   [writeConfigData][93]
+        *   [Parameters][94]
+    *   [getConfigDataSize][95]
+    *   [readEeprom][96]
+        *   [Parameters][97]
+    *   [writeEeprom][98]
+        *   [Parameters][99]
+    *   [clearEeprom][100]
+    *   [getEepromSize][101]
+    *   [addLogHandler][102]
+        *   [Parameters][103]
+    *   [removeLogHandler][104]
+        *   [Parameters][105]
+    *   [getLogHandlers][106]
+    *   [unprotectDevice][107]
+        *   [Parameters][108]
+    *   [getProtectionState][109]
+    *   [getEnv][110]
+        *   [Properties][111]
+    *   [getEnv][112]
+        *   [Properties][113]
+    *   [getEnv][114]
+    *   [clearEnv][115]
+        *   [Properties][116]
+    *   [clearEnv][117]
+    *   [sendProtobufRequest][118]
+        *   [Parameters][119]
+*   [UnprotectDeviceResult][120]
+    *   [Properties][121]
+*   [GetProtectionStateResult][122]
+    *   [Properties][123]
+*   [sinon][124]
+*   [DfuError][125]
+    *   [Parameters][126]
+*   [DfuseCommand][127]
+*   [open][128]
+*   [close][129]
+*   [leave][130]
+*   [enterSafeMode][131]
+*   [clearSecurityModeOverride][132]
+*   [getProtectionState][133]
+*   [setAltSetting][134]
+    *   [Parameters][135]
+*   [doDownload][136]
+    *   [Parameters][137]
+*   [\_sendDnloadRequest][138]
+    *   [Parameters][139]
+*   [\_getStatus][140]
+*   [\_pollUntil][141]
+    *   [Parameters][142]
+*   [\_clearStatus][143]
+*   [\_parseMemoryDescriptor][144]
+    *   [Parameters][145]
+*   [\_dfuseCommand][146]
+    *   [Parameters][147]
+*   [\_getSegment][148]
+    *   [Parameters][149]
+*   [\_getSectorStart][150]
+    *   [Parameters][151]
+*   [\_getSectorEnd][152]
+    *   [Parameters][153]
+*   [\_erase][154]
+    *   [Parameters][155]
+*   [DeviceError][156]
+    *   [Parameters][157]
+*   [NotFoundError][158]
+    *   [Parameters][159]
+*   [NotAllowedError][160]
+    *   [Parameters][161]
+*   [StateError][162]
+    *   [Parameters][163]
+*   [TimeoutError][164]
+    *   [Parameters][165]
+*   [MemoryError][166]
+    *   [Parameters][167]
+*   [ProtocolError][168]
+    *   [Parameters][169]
+*   [UsbError][170]
+    *   [Parameters][171]
+*   [InternalError][172]
+    *   [Parameters][173]
+*   [RequestError][174]
+    *   [Parameters][175]
+*   [UsbStallError][176]
+    *   [Parameters][177]
+*   [DeviceProtectionError][178]
+    *   [Parameters][179]
+*   [UnsupportedDfuseCommandError][180]
+    *   [Parameters][181]
+*   [Gen3Device][182]
+    *   [Parameters][183]
+*   [LinuxDevice][184]
+    *   [getDeviceMode][185]
+*   [NetworkStatus][186]
+*   [convertInterfaceAddress][187]
+    *   [Parameters][188]
+*   [convertIpv4Address][189]
+    *   [Parameters][190]
+*   [convertIpv6Address][191]
+    *   [Parameters][192]
+*   [NetworkDevice][193]
+    *   [Parameters][194]
+*   [getDevices][195]
+    *   [Parameters][196]
+*   [openDeviceById][197]
+    *   [Parameters][198]
+*   [openNativeUsbDevice][199]
+    *   [Parameters][200]
+*   [requestDevice][201]
+    *   [Parameters][202]
+*   [getEdlDevices][203]
+*   [fromProtobufEnum][204]
+    *   [Parameters][205]
+*   [extractBits][206]
+    *   [Parameters][207]
+*   [Result][208]
+*   [messageForResultCode][209]
+    *   [Parameters][210]
+*   [DEVICE\_CLASSES][211]
+*   [setDevicePrototype][212]
+    *   [Parameters][213]
+*   [][214]
+*   [WifiAntenna][215]
+*   [WifiSecurity][216]
+*   [WifiCipher][217]
+*   [EapMethod][218]
+*   [WifiDeviceLegacy][219]
+    *   [Parameters][220]
+*   [WiFiSecurity][221]
+*   [WifiDevice][222]
+    *   [Parameters][223]
 
 ## CellularDevice
 
-[src/cellular-device.js:13-71][223]
+[src/cellular-device.js:13-71][224]
 
 Cellular device.
 
@@ -236,63 +237,63 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 ### Parameters
 
--   `base`  
+*   `base` &#x20;
 
 ## CloudConnectionStatus
 
-[src/cloud-device.js:13-22][224]
+[src/cloud-device.js:13-22][225]
 
 Cloud connection status.
 
-Type: [String][225]
+Type: [String][226]
 
 ### DISCONNECTED
 
-[src/cloud-device.js:15-15][226]
+[src/cloud-device.js:15-15][227]
 
 Disconnected.
 
 ### CONNECTING
 
-[src/cloud-device.js:17-17][227]
+[src/cloud-device.js:17-17][228]
 
 Connecting.
 
 ### CONNECTED
 
-[src/cloud-device.js:19-19][228]
+[src/cloud-device.js:19-19][229]
 
 Connected.
 
 ### DISCONNECTING
 
-[src/cloud-device.js:21-21][229]
+[src/cloud-device.js:21-21][230]
 
 Disconnecting.
 
 ## ServerProtocol
 
-[src/cloud-device.js:29-34][230]
+[src/cloud-device.js:29-34][231]
 
 Server protocol types.
 
-Type: [String][225]
+Type: [String][226]
 
 ### TCP
 
-[src/cloud-device.js:31-31][231]
+[src/cloud-device.js:31-31][232]
 
 TCP.
 
 ### UDP
 
-[src/cloud-device.js:33-33][232]
+[src/cloud-device.js:33-33][233]
 
 UDP.
 
 ## CloudDevice
 
-[src/cloud-device.js:44-380][233]
+[src/cloud-device.js:44-380][234]
 
 Cloud-enabled device.
 
@@ -301,44 +302,45 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 ### Parameters
 
--   `base`  
+*   `base` &#x20;
 
 ## config
 
-[src/config.js:31-33][234]
+[src/config.js:31-33][235]
 
 Set global options.
 
 ### Parameters
 
--   `options` **[Object][235]?** Options.
-    -   `options.requestTimeout` **[Number][236]** Default request timeout (milliseconds). (optional, default `60000`)
-    -   `options.log` **[Object][235]?** Logger instance. The logger is expected to have the following methods:
-                        `trace(String)`, `info(String)`, `warn(String)`, `error(String)`.
+*   `options` **[Object][236]?** Options.
 
-Returns **[Object][235]** Current options.
+    *   `options.requestTimeout` **[Number][237]** Default request timeout (milliseconds). (optional, default `60000`)
+    *   `options.log` **[Object][236]?** Logger instance. The logger is expected to have the following methods:
+        `trace(String)`, `info(String)`, `warn(String)`, `error(String)`.
+
+Returns **[Object][236]** Current options.
 
 ## PollingPolicy
 
-[src/device-base.js:58-61][237]
+[src/device-base.js:58-61][238]
 
 Predefined polling policies.
 
-Type: [Function][238]
+Type: [Function][239]
 
 ### DEFAULT
 
-[src/device-base.js:60-60][239]
+[src/device-base.js:60-60][240]
 
 Default polling policy.
 
 #### Parameters
 
--   `n`  
+*   `n` &#x20;
 
 ## DeviceBase
 
-[src/device-base.js:86-751][240]
+[src/device-base.js:86-751][241]
 
 **Extends EventEmitter**
 
@@ -349,79 +351,82 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 ### Parameters
 
--   `dev`  
--   `info`  
+*   `dev` &#x20;
+*   `info` &#x20;
 
 ### open
 
-[src/device-base.js:121-175][241]
+[src/device-base.js:121-175][242]
 
 Open the device.
 
 #### Parameters
 
--   `options` **[Object][235]?** Options.
-    -   `options.concurrentRequests` **[Number][236]?** Maximum number of requests that can be sent to the
-               device concurrently. Requests that exceed this limit are queued. By default, this parameter
-               is set to the maximum number of concurrent requests supported by the device.
+*   `options` **[Object][236]?** Options.
 
-Returns **[Promise][242]** 
+    *   `options.concurrentRequests` **[Number][237]?** Maximum number of requests that can be sent to the
+        device concurrently. Requests that exceed this limit are queued. By default, this parameter
+        is set to the maximum number of concurrent requests supported by the device.
+
+Returns **[Promise][243]**&#x20;
 
 ### close
 
-[src/device-base.js:187-216][243]
+[src/device-base.js:187-216][244]
 
 Close the device.
 
 #### Parameters
 
--   `options` **[Object][235]?** Options.
-    -   `options.processPendingRequests` **[Boolean][244]** Whether to complete processing of the
-               pending requests before closing the device. (optional, default `true`)
-    -   `options.timeout` **[Number][236]?** Timeout for processing pending requests (milliseconds).
-               By default, the device is kept open until all requests are processed.
+*   `options` **[Object][236]?** Options.
 
-Returns **[Promise][242]** 
+    *   `options.processPendingRequests` **[Boolean][245]** Whether to complete processing of the
+        pending requests before closing the device. (optional, default `true`)
+    *   `options.timeout` **[Number][237]?** Timeout for processing pending requests (milliseconds).
+        By default, the device is kept open until all requests are processed.
+
+Returns **[Promise][243]**&#x20;
 
 ### sendControlRequest
 
-[src/device-base.js:232-285][245]
+[src/device-base.js:232-285][246]
 
 Send a control request to the device.
 
 #### Parameters
 
--   `type` **[Number][236]** Request type.
--   `data` **([Buffer][246] \| [String][225])** Request data.
--   `options` **[Object][235]?** Request options.
-    -   `options.pollingPolicy` **([Function][238] \| [Number][236])** Request polling policy.
-               This parameter specifies how frequently the device will be polled to determine the result
-               of the request. The argument can either be a function that returns the number of milliseconds
-               to wait before polling the device again or a number that specifies a fixed interval. (optional, default `PollingPolicy.DEFAULT`)
-    -   `options.timeout` **[Number][236]?** Request timeout. The default timeout can be configured via
-               [config][13].
+*   `type` **[Number][237]** Request type.
+*   `data` **([Buffer][247] | [String][226])** Request data.
+*   `options` **[Object][236]?** Request options.
 
-Returns **[Promise][242]&lt;[Object][235]>** Response object.
+    *   `options.pollingPolicy` **([Function][239] | [Number][237])** Request polling policy.
+        This parameter specifies how frequently the device will be polled to determine the result
+        of the request. The argument can either be a function that returns the number of milliseconds
+        to wait before polling the device again or a number that specifies a fixed interval. (optional, default `PollingPolicy.DEFAULT`)
+    *   `options.timeout` **[Number][237]?** Request timeout. The default timeout can be configured via
+        [config][13].
+
+Returns **[Promise][243]<[Object][236]>** Response object.
 
 ### reset
 
-[src/device-base.js:294-299][247]
+[src/device-base.js:294-299][248]
 
 Perform the system reset.
 
 This method only works in DFU mode.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 ### isOpen
 
-[src/device-base.js:304-306][248]
+[src/device-base.js:304-306][249]
 
 Set to `true` if the device is open.
 
 ### id
 
-[src/device-base.js:313-315][249]
+[src/device-base.js:313-315][250]
 
 Device ID.
 
@@ -429,7 +434,7 @@ This property is set to `null` if the device is closed.
 
 ### firmwareVersion
 
-[src/device-base.js:322-324][250]
+[src/device-base.js:322-324][251]
 
 Device OS system version.
 
@@ -437,173 +442,173 @@ This property is set to `null` if the device is closed or the version could not 
 
 ### type
 
-[src/device-base.js:329-331][251]
+[src/device-base.js:329-331][252]
 
 Device type (photon, boron, tracker, etc)
 
 ### platformId
 
-[src/device-base.js:336-338][252]
+[src/device-base.js:336-338][253]
 
 Platform ID
 
 ### vendorId
 
-[src/device-base.js:343-345][253]
+[src/device-base.js:343-345][254]
 
 USB vendor ID.
 
 ### productId
 
-[src/device-base.js:350-352][254]
+[src/device-base.js:350-352][255]
 
 USB product ID.
 
 ### isInDfuMode
 
-[src/device-base.js:357-359][255]
+[src/device-base.js:357-359][256]
 
 Set to `true` if this device is in the DFU mode.
 
 ### usbDevice
 
-[src/device-base.js:364-366][256]
+[src/device-base.js:364-366][257]
 
 Internal USB device handle.
 
 ### quirks
 
-[src/device-base.js:371-373][257]
+[src/device-base.js:371-373][258]
 
 Device USB quirks
 
 ## BOOTLOADER
 
-[src/device.js:14-14][258]
+[src/device.js:14-14][259]
 
 Bootloader module.
 
-## SYSTEM_PART
+## SYSTEM\_PART
 
-[src/device.js:16-16][259]
+[src/device.js:16-16][260]
 
 System part module.
 
-## USER_PART
+## USER\_PART
 
-[src/device.js:18-18][260]
+[src/device.js:18-18][261]
 
 User part module.
 
-## MONO_FIRMWARE
+## MONO\_FIRMWARE
 
-[src/device.js:20-20][261]
+[src/device.js:20-20][262]
 
 Monolithic firmware module.
 
-## NCP_FIRMWARE
+## NCP\_FIRMWARE
 
-[src/device.js:22-22][262]
+[src/device.js:22-22][263]
 
 Network co-processor firmware module
 
-## RADIO_STACK
+## RADIO\_STACK
 
-[src/device.js:24-24][263]
+[src/device.js:24-24][264]
 
 Radio stack module
 
 ## FirmwareModule
 
-[src/device.js:32-43][264]
+[src/device.js:32-43][265]
 
 Firmware module types.
 
-Type: [String][225]
+Type: [String][226]
 
 ## FirmwareModuleStore
 
-[src/device.js:50-55][265]
+[src/device.js:50-55][266]
 
 Firmware module store.
 
-Type: [String][225]
+Type: [String][226]
 
 ## FirmwareModuleDisplayNames
 
-[src/device.js:74-85][266]
+[src/device.js:74-85][267]
 
 Firmware module readable names
 
-Type: [String][225]
+Type: [String][226]
 
 ## DeviceMode
 
-[src/device.js:92-97][267]
+[src/device.js:92-97][268]
 
 Device modes.
 
-Type: [String][225]
+Type: [String][226]
 
 ### NORMAL
 
-[src/device.js:94-94][268]
+[src/device.js:94-94][269]
 
 Device is in normal mode.
 
 ### LISTENING
 
-[src/device.js:96-96][269]
+[src/device.js:96-96][270]
 
 Device is in listening mode.
 
 ## LogLevel
 
-[src/device.js:104-117][270]
+[src/device.js:104-117][271]
 
 Logging levels.
 
-Type: [String][225]
+Type: [String][226]
 
 ### ALL
 
-[src/device.js:106-106][271]
+[src/device.js:106-106][272]
 
 Enables logging of all messages.
 
 ### TRACE
 
-[src/device.js:108-108][272]
+[src/device.js:108-108][273]
 
 Enables logging of trace messages.
 
 ### INFO
 
-[src/device.js:110-110][273]
+[src/device.js:110-110][274]
 
 Enables logging of info messages.
 
 ### WARN
 
-[src/device.js:112-112][274]
+[src/device.js:112-112][275]
 
 Enables logging of warning messages.
 
 ### ERROR
 
-[src/device.js:114-114][275]
+[src/device.js:114-114][276]
 
 Enables logging of error messages.
 
 ### NONE
 
-[src/device.js:116-116][276]
+[src/device.js:116-116][277]
 
 Disables logging of any messages.
 
 ## Device
 
-[src/device.js:166-1273][277]
+[src/device.js:166-1273][278]
 
 **Extends DeviceBase**
 
@@ -614,184 +619,193 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 ### getSerialNumber
 
-[src/device.js:178-185][278]
+[src/device.js:178-185][279]
 
 Get the device's serial number.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 1.5.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 1.5.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]&lt;[String][225]>** 
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]<[String][226]>**&#x20;
 
 ### getDeviceId
 
-[src/device.js:198-205][279]
+[src/device.js:198-205][280]
 
 Get the device's id.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 1.5.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 1.5.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]&lt;[String][225]>** 
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]<[String][226]>**&#x20;
 
 ### reset
 
-[src/device.js:225-239][280]
+[src/device.js:225-239][281]
 
 Perform the system reset.
 
 Note: The only safe operation that can be performed on the device instance after the device
-resets is closing it via [DeviceBase#close][281].
+resets is closing it via [DeviceBase#close][282].
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
 
 The `force` option is supported since Device OS 2.0.0.
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.force` **[Boolean][244]?** Reset the device immediately, even if it is busy performing
-               some blocking operation, such as writing to flash. (optional, default `false`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]** 
+    *   `options.force` **[Boolean][245]?** Reset the device immediately, even if it is busy performing
+        some blocking operation, such as writing to flash. (optional, default `false`)
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]**&#x20;
 
 ### factoryReset
 
-[src/device.js:255-257][282]
+[src/device.js:255-257][283]
 
 Perform the factory reset.
 
 Note: The only safe operation that can be performed on the device instance after the device
-resets is closing it via [DeviceBase#close][281].
+resets is closing it via [DeviceBase#close][282].
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]** 
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]**&#x20;
 
 ### enterDfuMode
 
-[src/device.js:276-298][283]
+[src/device.js:276-298][284]
 
 Reset and enter the DFU mode.
 
 Note: The only safe operation that can be performed on the device instance after the device
-resets is closing it via [DeviceBase#close][281].
+resets is closing it via [DeviceBase#close][282].
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.noReconnectWait` **[Boolean][244]?** After entering DFU mode, do not attempt to connect to the device to make sure it's in DFU mode.
-            This can be useful in a web browser because connecting to the device in DFU mode may prompt the user to authorize
-            access to the device. (optional, default `false`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]** 
+    *   `options.noReconnectWait` **[Boolean][245]?** After entering DFU mode, do not attempt to connect to the device to make sure it's in DFU mode.
+        This can be useful in a web browser because connecting to the device in DFU mode may prompt the user to authorize
+        access to the device. (optional, default `false`)
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]**&#x20;
 
 ### enterSafeMode
 
-[src/device.js:315-320][284]
+[src/device.js:315-320][285]
 
 Reset and enter the safe mode.
 
 Note: The only safe operation that can be performed on the device instance after the device
-resets is closing it via [DeviceBase#close][281].
+resets is closing it via [DeviceBase#close][282].
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]** 
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]**&#x20;
 
 ### enterListeningMode
 
-[src/device.js:333-357][285]
+[src/device.js:333-357][286]
 
 Enter listening mode.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]** Resolves when either device is confirmed to be in listening mode, throws an error, or timeout exceeded.
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]** Resolves when either device is confirmed to be in listening mode, throws an error, or timeout exceeded.
 
 ### leaveListeningMode
 
-[src/device.js:370-372][286]
+[src/device.js:370-372][287]
 
 Leave the listening mode.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]** 
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]**&#x20;
 
 ### getDeviceMode
 
-[src/device.js:385-388][287]
+[src/device.js:385-388][288]
 
 Get the device mode.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 1.1.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 1.1.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]&lt;[DeviceMode][288]>** 
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]<[DeviceMode][46]>**&#x20;
 
 ### startNyanSignal
 
@@ -801,15 +815,16 @@ Start the Nyan LED indication.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]** 
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]**&#x20;
 
 ### stopNyanSignal
 
@@ -819,15 +834,16 @@ Stop the Nyan LED indication.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
 
 #### Parameters
 
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]** 
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]**&#x20;
 
 ### updateFirmware
 
@@ -837,17 +853,18 @@ Perform the firmware update.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
 
 #### Parameters
 
--   `data` **[Buffer][246]** Firmware data.
--   `options` **[Object][235]?** Options. (optional, default `{}`)
-    -   `options.timeout` **[Number][236]?** Timeout (milliseconds). (optional, default `DEFAULT_FIRMWARE_UPDATE_TIMEOUT`)
-    -   `options.progress` **[Function][238]?** User's callback function to log progress of the flashing process.
+*   `data` **[Buffer][247]** Firmware data.
+*   `options` **[Object][236]?** Options. (optional, default `{}`)
 
-Returns **[Promise][242]** 
+    *   `options.timeout` **[Number][237]?** Timeout (milliseconds). (optional, default `DEFAULT_FIRMWARE_UPDATE_TIMEOUT`)
+    *   `options.progress` **[Function][239]?** User's callback function to log progress of the flashing process.
+
+Returns **[Promise][243]**&#x20;
 
 ### getFirmwareModule
 
@@ -857,20 +874,19 @@ Get firmware module data.
 
 #### Parameters
 
--   `module` **[String][225]** Module type.
--   `index` **[Number][236]?** Module index.
+*   `module` **[String][226]** Module type.
+*   `index` **[Number][237]?** Module index.
 
-Returns **[Promise][242]&lt;[Buffer][246]>** 
+Returns **[Promise][243]<[Buffer][247]>**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### getAssetInfo
 
@@ -880,14 +896,15 @@ Get asset info.
 
 Supported platforms:
 
--   Gen 3+ (since Device OS 5.6.0)
+*   Gen 3+ (since Device OS 5.6.0)
 
 #### Parameters
 
--   `$0` **[Object][235]**  (optional, default `{}`)
-    -   `$0.timeout`   (optional, default `globalOptions.timeout`)
+*   `$0` **[Object][236]**  (optional, default `{}`)
 
-Returns **[Promise][242]&lt;[Array][294]>** List of asssets available on the device.
+    *   `$0.timeout`   (optional, default `globalOptions.timeout`)
+
+Returns **[Promise][243]<[Array][294]>** List of asssets available on the device.
 
 ### getFirmwareModuleInfo
 
@@ -897,16 +914,17 @@ Get firmware module info.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 0.9.0)
--   Gen 2 (since Device OS 0.8.0)
--   New format since 5.6.0 (old format in 'modules_deprecated')
+*   Gen 3 (since Device OS 0.9.0)
+*   Gen 2 (since Device OS 0.8.0)
+*   New format since 5.6.0 (old format in 'modules\_deprecated')
 
 #### Parameters
 
--   `$0` **[Object][235]**  (optional, default `{}`)
-    -   `$0.timeout`   (optional, default `globalOptions.requestTimeout`)
+*   `$0` **[Object][236]**  (optional, default `{}`)
 
-Returns **[Promise][242]&lt;[Array][294]>** List of modules installed into the device and their dependencies
+    *   `$0.timeout`   (optional, default `globalOptions.requestTimeout`)
+
+Returns **[Promise][243]<[Array][294]>** List of modules installed into the device and their dependencies
 
 ### hasModularFirmware
 
@@ -914,17 +932,16 @@ Returns **[Promise][242]&lt;[Array][294]>** List of modules installed into the d
 
 Check if the device runs a modular firmware.
 
-Returns **[Promise][242]&lt;[Boolean][244]>** 
+Returns **[Promise][243]<[Boolean][245]>**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### setFactoryFirmware
 
@@ -934,19 +951,18 @@ Set factory firmware.
 
 #### Parameters
 
--   `data` **[Buffer][246]** Firmware data.
+*   `data` **[Buffer][247]** Firmware data.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### getFactoryFirmware
 
@@ -954,17 +970,16 @@ Returns **[Promise][242]**
 
 Get factory firmware.
 
-Returns **[Promise][242]&lt;[Buffer][246]>** 
+Returns **[Promise][243]<[Buffer][247]>**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### readConfigData
 
@@ -974,20 +989,19 @@ Read configuration data.
 
 #### Parameters
 
--   `address` **[Number][236]** Address.
--   `size` **[Number][236]** Data size.
+*   `address` **[Number][237]** Address.
+*   `size` **[Number][237]** Data size.
 
-Returns **[Promise][242]&lt;[Buffer][246]>** 
+Returns **[Promise][243]<[Buffer][247]>**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### writeConfigData
 
@@ -997,20 +1011,19 @@ Write configuration data.
 
 #### Parameters
 
--   `address` **[Number][236]** Address.
--   `data` **[Buffer][246]** Data.
+*   `address` **[Number][237]** Address.
+*   `data` **[Buffer][247]** Data.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### getConfigDataSize
 
@@ -1018,17 +1031,16 @@ Returns **[Promise][242]**
 
 Get size of the configuration data.
 
-Returns **[Promise][242]&lt;[Number][236]>** 
+Returns **[Promise][243]<[Number][237]>**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### readEeprom
 
@@ -1038,20 +1050,19 @@ Read from EEPROM.
 
 #### Parameters
 
--   `address` **[Number][236]** Address.
--   `size` **[Number][236]** Data size.
+*   `address` **[Number][237]** Address.
+*   `size` **[Number][237]** Data size.
 
-Returns **[Promise][242]&lt;[Buffer][246]>** 
+Returns **[Promise][243]<[Buffer][247]>**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### writeEeprom
 
@@ -1061,20 +1072,19 @@ Write to EEPROM.
 
 #### Parameters
 
--   `address` **[Number][236]** Address.
--   `data` **[Buffer][246]** Data.
+*   `address` **[Number][237]** Address.
+*   `data` **[Buffer][247]** Data.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### clearEeprom
 
@@ -1082,17 +1092,16 @@ Returns **[Promise][242]**
 
 Clear EEPROM.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### getEepromSize
 
@@ -1100,17 +1109,16 @@ Returns **[Promise][242]**
 
 Get size of the EEPROM.
 
-Returns **[Promise][242]&lt;[Number][236]>** 
+Returns **[Promise][243]<[Number][237]>**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
     Supported platforms:
 
-    -   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
-
+    *   Gen 2 (since Device OS 0.8.0, deprecated in 2.0.0)
 
 ### addLogHandler
 
@@ -1120,21 +1128,21 @@ Add a log handler.
 
 #### Parameters
 
--   `options` **[Object][235]** Options.
-    -   `options.id` **[String][225]** Handler ID.
-    -   `options.stream` **[String][225]** Output stream: `Serial`, `Serial1`, `USBSerial1`, etc.
-    -   `options.format` **[String][225]?** Message format: `default`, `json`.
-    -   `options.level` **[String][225]?** Default logging level: `trace`, `info`, `warn`, `error`, `none`, `all`.
-    -   `options.filters` **[Array][294]?** Category filters.
-    -   `options.baudRate` **[Number][236]?** Baud rate.
+*   `options` **[Object][236]** Options.
 
-Returns **[Promise][242]** 
+    *   `options.id` **[String][226]** Handler ID.
+    *   `options.stream` **[String][226]** Output stream: `Serial`, `Serial1`, `USBSerial1`, etc.
+    *   `options.format` **[String][226]?** Message format: `default`, `json`.
+    *   `options.level` **[String][226]?** Default logging level: `trace`, `info`, `warn`, `error`, `none`, `all`.
+    *   `options.filters` **[Array][294]?** Category filters.
+    *   `options.baudRate` **[Number][237]?** Baud rate.
+
+Returns **[Promise][243]**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
-
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
 ### removeLogHandler
 
@@ -1144,16 +1152,16 @@ Remove a log handler.
 
 #### Parameters
 
--   `options` **[Object][235]** Options.
-    -   `options.id` **[String][225]** Handler ID.
+*   `options` **[Object][236]** Options.
 
-Returns **[Promise][242]** 
+    *   `options.id` **[String][226]** Handler ID.
+
+Returns **[Promise][243]**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
-
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
 ### getLogHandlers
 
@@ -1161,13 +1169,12 @@ Returns **[Promise][242]**
 
 Get the list of active log handlers.
 
-Returns **[Promise][242]&lt;[Array][294]&lt;[Object][235]>>** 
+Returns **[Promise][243]<[Array][294]<[Object][236]>>**&#x20;
 
 **Meta**
 
--   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
-                be removed in future versions of this library.
-
+*   **deprecated**: This method is not guaranteed to work with recent versions of Device OS and it will
+    be removed in future versions of this library.
 
 ### unprotectDevice
 
@@ -1177,125 +1184,128 @@ Request the device to temporarily disable device protection.
 
 #### Parameters
 
--   `param` **[Object][235]** Parameters.
-    -   `param.action` **[String][225]** `prepare`, `confirm` or `reset`.
-    -   `param.serverNonce` **[Buffer][246]?** Server nonce. Mandatory if `action` is `prepare`.
-    -   `param.serverSignature` **[Buffer][246]?** Server signature. Mandatory if `action` is `confirm`.
-    -   `param.serverPublicKeyFingerprint` **[Buffer][246]?** Fingerprint of the server public key. Mandatory if `action` is `confirm`.
+*   `param` **[Object][236]** Parameters.
 
-Returns **[Promise][242]&lt;[UnprotectDeviceResult][310]>** 
+    *   `param.action` **[String][226]** `prepare`, `confirm` or `reset`.
+    *   `param.serverNonce` **[Buffer][247]?** Server nonce. Mandatory if `action` is `prepare`.
+    *   `param.serverSignature` **[Buffer][247]?** Server signature. Mandatory if `action` is `confirm`.
+    *   `param.serverPublicKeyFingerprint` **[Buffer][247]?** Fingerprint of the server public key. Mandatory if `action` is `confirm`.
+
+Returns **[Promise][243]<[UnprotectDeviceResult][120]>**&#x20;
 
 ### getProtectionState
 
-[src/device.js:993-1004][311]
+[src/device.js:993-1004][310]
 
 Check if device protection is enabled.
 
-Returns **[GetProtectionStateResult][312]** 
+Returns **[GetProtectionStateResult][122]**&#x20;
 
 ### getEnv
 
-[src/device.js:1030-1044][313]
+[src/device.js:1030-1044][311]
 
-Type: [Object][235]
+Type: [Object][236]
 
 #### Properties
 
--   `value` **[String][225]** Variable value.
--   `isApp` **[Boolean][244]** If `true`, this is an application variable.
+*   `value` **[String][226]** Variable value.
+*   `isApp` **[Boolean][245]** If `true`, this is an application variable.
 
 ### getEnv
 
-[src/device.js:1030-1044][313]
+[src/device.js:1030-1044][311]
 
-Type: [Object][235]
+Type: [Object][236]
 
 #### Properties
 
--   `env` **[Object][235]&lt;[string][225], EnvValue>** Environment variables.
--   `snapshot` **[Object][235]?** Snapshot info.
-    -   `snapshot.hash` **[String][225]** Snapshot hash.
+*   `env` **[Object][236]<[string][226], EnvValue>** Environment variables.
+*   `snapshot` **[Object][236]?** Snapshot info.
+
+    *   `snapshot.hash` **[String][226]** Snapshot hash.
 
 ### getEnv
 
-[src/device.js:1030-1044][313]
+[src/device.js:1030-1044][311]
 
 Get all defined environment variables.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 6.4.0)
--   Gen 4 (since Device OS 6.4.0)
+*   Gen 3 (since Device OS 6.4.0)
+*   Gen 4 (since Device OS 6.4.0)
 
-Returns **[Promise][242]&lt;GetEnvResult>** 
+Returns **[Promise][243]\<GetEnvResult>**&#x20;
 
 ### clearEnv
 
-[src/device.js:1061-1066][314]
+[src/device.js:1061-1066][312]
 
-Type: [Object][235]
+Type: [Object][236]
 
 #### Properties
 
--   `needReset` **[Boolean][244]** If `true`, a system reset is needed to apply the changes.
+*   `needReset` **[Boolean][245]** If `true`, a system reset is needed to apply the changes.
 
 ### clearEnv
 
-[src/device.js:1061-1066][314]
+[src/device.js:1061-1066][312]
 
 Clear all defined environment variables.
 
 Supported platforms:
 
--   Gen 3 (since Device OS 6.4.0)
--   Gen 4 (since Device OS 6.4.0)
+*   Gen 3 (since Device OS 6.4.0)
+*   Gen 4 (since Device OS 6.4.0)
 
-Returns **[Promise][242]&lt;ClearEnvResult>** 
+Returns **[Promise][243]\<ClearEnvResult>**&#x20;
 
 ### sendProtobufRequest
 
-[src/device.js:1076-1099][315]
+[src/device.js:1076-1099][313]
 
 Sends a protobuf encoded request to Device and decodes response. Use higher level methods like getSerialNumber() than this if possible.
 
 #### Parameters
 
--   `protobufMessageName` **[String][225]** The protobuf message name, see DeviceOSProtobuf.getDefinitions() for valid values.
--   `protobufMessageData` **[Object][235]** data that will be encoded into the protobuf request before sending to device (optional, default `{}`)
--   `opts` **any** See sendControlRequest(), same options are here.
+*   `protobufMessageName` **[String][226]** The protobuf message name, see DeviceOSProtobuf.getDefinitions() for valid values.
+*   `protobufMessageData` **[Object][236]** data that will be encoded into the protobuf request before sending to device (optional, default `{}`)
+*   `opts` **any** See sendControlRequest(), same options are here.
 
+<!---->
 
--   Throws **[RequestError][316]** thrown when message isn't supported by device or other USB related failures
+*   Throws **[RequestError][174]** thrown when message isn't supported by device or other USB related failures
 
-Returns **[Object][235]** Depends on schema defined by `req.reply`
+Returns **[Object][236]** Depends on schema defined by `req.reply`
 
 ## UnprotectDeviceResult
 
-[src/device.js:928-980][317]
+[src/device.js:928-980][314]
 
-Type: [Object][235]
+Type: [Object][236]
 
 ### Properties
 
--   `protected` **[Boolean][244]** If `true`, device protection is enabled.
--   `deviceNonce` **[Buffer][246]?** Device nonce.
--   `deviceSignatute` **[Buffer][246]?** Device signature.
--   `devicePublicKeyFingerprint` **[Buffer][246]?** Fingerprint of the device public key.
+*   `protected` **[Boolean][245]** If `true`, device protection is enabled.
+*   `deviceNonce` **[Buffer][247]?** Device nonce.
+*   `deviceSignatute` **[Buffer][247]?** Device signature.
+*   `devicePublicKeyFingerprint` **[Buffer][247]?** Fingerprint of the device public key.
 
 ## GetProtectionStateResult
 
-[src/device.js:993-1004][318]
+[src/device.js:993-1004][315]
 
-Type: [Object][235]
+Type: [Object][236]
 
 ### Properties
 
--   `protected` **[Boolean][244]** If `true`, device protection is enabled.
--   `overridden` **[Boolean][244]** If `true`, device protection was disabled temporarily.
+*   `protected` **[Boolean][245]** If `true`, device protection is enabled.
+*   `overridden` **[Boolean][245]** If `true`, device protection was disabled temporarily.
 
 ## sinon
 
-[src/device.test.js:7-7][319]
+[src/device.test.js:7-7][316]
 
 We deliberately don't use fakeUSB in these tests because it mocks out src/device.js
 which is the object under test in this file. Instead, we take a different mocking
@@ -1303,7 +1313,7 @@ strategy that also mocks out USB hardware, but doesn't mock src/device.js.
 
 ## DfuError
 
-[src/dfu.js:26-31][320]
+[src/dfu.js:26-31][317]
 
 **Extends DeviceError**
 
@@ -1311,11 +1321,11 @@ A generic DFU error.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## DfuseCommand
 
-[src/dfu.js:129-137][321]
+[src/dfu.js:129-137][318]
 
 DFU with ST Microsystems extensions.
 
@@ -1323,206 +1333,208 @@ AN3156: USB DFU protocol used in the STM32 bootloader.
 
 ## open
 
-[src/dfu.js:168-176][322]
+[src/dfu.js:168-176][319]
 
 Open DFU interface.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 ## close
 
-[src/dfu.js:183-187][323]
+[src/dfu.js:183-187][320]
 
 Close DFU interface.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 ## leave
 
-[src/dfu.js:194-205][324]
+[src/dfu.js:194-205][321]
 
 Leave DFU mode.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 ## enterSafeMode
 
-[src/dfu.js:212-219][325]
+[src/dfu.js:212-219][322]
 
 Enter safe mode.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 ## clearSecurityModeOverride
 
-[src/dfu.js:226-230][326]
+[src/dfu.js:226-230][323]
 
 Re-enable device protection.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 ## getProtectionState
 
-[src/dfu.js:238-259][327]
+[src/dfu.js:238-259][324]
 
 Get the protection state of the device.
 A device with protection enabled will have all segments not readable and not writeable.
 
-Returns **[Promise][242]** Object with property 'protected'
+Returns **[Promise][243]** Object with property 'protected'
 
 ## setAltSetting
 
-[src/dfu.js:267-302][328]
+[src/dfu.js:267-302][325]
 
 Set the alternate interface for DFU and initialize memory information.
 
 ### Parameters
 
--   `setting` **[number][236]** The alternate interface index to set.
+*   `setting` **[number][237]** The alternate interface index to set.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 ## doDownload
 
-[src/dfu.js:315-386][329]
+[src/dfu.js:315-386][326]
 
 Perform DFU download of binary data to the device.
 
 ### Parameters
 
--   `options` **[Object][235]** Options.
-    -   `options.startAddr` **[number][236]** The starting address to write the data.
-    -   `options.data` **[Buffer][246]** The binary data to write.
-    -   `options.noErase` **[boolean][244]?** Skip erasing the device memory.
-    -   `options.leave` **[boolean][244]?** Leave DFU mode after download.
-    -   `options.progress` **[function][238]?** Callback function used to log progress.
+*   `options` **[Object][236]** Options.
 
-Returns **[Promise][242]** 
+    *   `options.startAddr` **[number][237]** The starting address to write the data.
+    *   `options.data` **[Buffer][247]** The binary data to write.
+    *   `options.noErase` **[boolean][245]?** Skip erasing the device memory.
+    *   `options.leave` **[boolean][245]?** Leave DFU mode after download.
+    *   `options.progress` **[function][239]?** Callback function used to log progress.
+
+Returns **[Promise][243]**&#x20;
 
 ## \_sendDnloadRequest
 
-[src/dfu.js:426-434][330]
+[src/dfu.js:426-434][327]
 
 Sends a download request to the DFU device with the specified request and value.
 This request is sent via nodeusb or webusb
 
 ### Parameters
 
--   `data`  
--   `wValue` **[number][236]** The value to be sent as part of the request.
--   `req` **[Buffer][246]** The request data buffer to be sent to the device.
+*   `data` &#x20;
+*   `wValue` **[number][237]** The value to be sent as part of the request.
+*   `req` **[Buffer][247]** The request data buffer to be sent to the device.
 
 ## \_getStatus
 
-[src/dfu.js:463-499][331]
+[src/dfu.js:463-499][328]
 
 Retrieves the status from the DFU (Device Firmware Upgrade) device.
 
--   Throws **[DfuError][332]** If parsing the DFU_GETSTATUS response fails or the status/state is invalid.
+*   Throws **[DfuError][125]** If parsing the DFU\_GETSTATUS response fails or the status/state is invalid.
 
-Returns **[Promise][242]&lt;[object][235]>** A Promise that resolves with the status object containing status, pollTimeout, and state.
+Returns **[Promise][243]<[object][236]>** A Promise that resolves with the status object containing status, pollTimeout, and state.
 
 ## \_pollUntil
 
-[src/dfu.js:507-523][333]
+[src/dfu.js:507-523][329]
 
 Poll until the given statePredicate is true or the device goes into dfuERROR state.
 
 ### Parameters
 
--   `statePredicate` **[function][238]** The function to check the device state.
+*   `statePredicate` **[function][239]** The function to check the device state.
 
-Returns **[object][235]** The DFU status object after polling.
+Returns **[object][236]** The DFU status object after polling.
 
 ## \_clearStatus
 
-[src/dfu.js:528-536][334]
+[src/dfu.js:528-536][330]
 
-Sends the DFU_CLRSTATUS request to the DFU device to clear any error status.
+Sends the DFU\_CLRSTATUS request to the DFU device to clear any error status.
 
 ## \_parseMemoryDescriptor
 
-[src/dfu.js:544-586][335]
+[src/dfu.js:544-586][331]
 
 Parse the memory descriptor string and create a memory map.
 
 ### Parameters
 
--   `desc` **[string][225]** The memory descriptor string.
+*   `desc` **[string][226]** The memory descriptor string.
 
-Returns **[object][235]** Memory map information.
+Returns **[object][236]** Memory map information.
 
 ## \_dfuseCommand
 
-[src/dfu.js:596-633][336]
+[src/dfu.js:596-633][332]
 
 Send a DfuSe command to the DFU device.
 
 ### Parameters
 
--   `command` **[number][236]** The DfuSe command to send.
--   `param` **[number][236]** Optional. The parameter for the command.
--   `len` **[number][236]** Optional. The length of the command payload.
+*   `command` **[number][237]** The DfuSe command to send.
+*   `param` **[number][237]** Optional. The parameter for the command.
+*   `len` **[number][237]** Optional. The length of the command payload.
 
-Returns **[Promise][242]** 
+Returns **[Promise][243]**&#x20;
 
 ## \_getSegment
 
-[src/dfu.js:641-653][337]
+[src/dfu.js:641-653][333]
 
 Get the memory segment that contains the given address.
 
 ### Parameters
 
--   `addr` **[number][236]** The address to find the corresponding memory segment.
+*   `addr` **[number][237]** The address to find the corresponding memory segment.
 
-Returns **([object][235] | null)** The memory segment containing the address, or null if not found.
+Returns **([object][236] | null)** The memory segment containing the address, or null if not found.
 
 ## \_getSectorStart
 
-[src/dfu.js:662-673][338]
+[src/dfu.js:662-673][334]
 
 Get the start address of the sector containing the given address.
 
 ### Parameters
 
--   `addr` **[number][236]** The address to find the corresponding sector start address.
--   `segment` **[object][235]** Optional. The memory segment containing the address. If not provided, it will be looked up.
+*   `addr` **[number][237]** The address to find the corresponding sector start address.
+*   `segment` **[object][236]** Optional. The memory segment containing the address. If not provided, it will be looked up.
 
-Returns **[number][236]** The start address of the sector.
+Returns **[number][237]** The start address of the sector.
 
 ## \_getSectorEnd
 
-[src/dfu.js:682-693][339]
+[src/dfu.js:682-693][335]
 
 Get the end address of the sector containing the given address.
 
 ### Parameters
 
--   `addr` **[number][236]** The address to find the corresponding sector end address.
--   `segment` **[object][235]** Optional. The memory segment containing the address. If not provided, it will be looked up.
+*   `addr` **[number][237]** The address to find the corresponding sector end address.
+*   `segment` **[object][236]** Optional. The memory segment containing the address. If not provided, it will be looked up.
 
-Returns **[number][236]** The end address of the sector.
+Returns **[number][237]** The end address of the sector.
 
 ## \_erase
 
-[src/dfu.js:703-741][340]
+[src/dfu.js:703-741][336]
 
 Erases the memory of the DFU device starting from the specified address and for the given length.
 This method erases memory sectors that are marked as erasable in the memory map.
 
 ### Parameters
 
--   `startAddr` **[number][236]** The starting address of the memory range to be erased.
--   `length` **[number][236]** The length of the memory range to be erased in bytes.
--   `progress`  
+*   `startAddr` **[number][237]** The starting address of the memory range to be erased.
+*   `length` **[number][237]** The length of the memory range to be erased in bytes.
+*   `progress` &#x20;
 
+<!---->
 
--   Throws **[Error][341]** If the start address or the length is outside the memory map bounds, or if erasing fails.
+*   Throws **[Error][337]** If the start address or the length is outside the memory map bounds, or if erasing fails.
 
 ## DeviceError
 
-[src/error.js:5-10][342]
+[src/error.js:5-10][338]
 
 **Extends Error**
 
@@ -1530,11 +1542,11 @@ Generic device error. This is a base class for all errors reported by the librar
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## NotFoundError
 
-[src/error.js:15-20][343]
+[src/error.js:15-20][339]
 
 **Extends DeviceError**
 
@@ -1542,11 +1554,11 @@ An error reported when a requested resource cannot be found.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## NotAllowedError
 
-[src/error.js:25-30][344]
+[src/error.js:25-30][340]
 
 **Extends DeviceError**
 
@@ -1554,11 +1566,11 @@ An error reported when a requested operation is not permitted.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## StateError
 
-[src/error.js:35-40][345]
+[src/error.js:35-40][341]
 
 **Extends DeviceError**
 
@@ -1566,11 +1578,11 @@ An error reported when an object is not in an appropriate state to perform an op
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## TimeoutError
 
-[src/error.js:45-50][346]
+[src/error.js:45-50][342]
 
 **Extends DeviceError**
 
@@ -1578,11 +1590,11 @@ Timeout error.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## MemoryError
 
-[src/error.js:55-60][347]
+[src/error.js:55-60][343]
 
 **Extends DeviceError**
 
@@ -1590,11 +1602,11 @@ An error reported when a device has no enough memory to perform an operation.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## ProtocolError
 
-[src/error.js:65-70][348]
+[src/error.js:65-70][344]
 
 **Extends DeviceError**
 
@@ -1602,11 +1614,11 @@ Protocol error.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## UsbError
 
-[src/error.js:75-80][349]
+[src/error.js:75-80][345]
 
 **Extends DeviceError**
 
@@ -1614,11 +1626,11 @@ USB error.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## InternalError
 
-[src/error.js:85-90][350]
+[src/error.js:85-90][346]
 
 **Extends DeviceError**
 
@@ -1626,11 +1638,11 @@ Internal error.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## RequestError
 
-[src/error.js:95-101][351]
+[src/error.js:95-101][347]
 
 **Extends DeviceError**
 
@@ -1638,12 +1650,12 @@ Request error.
 
 ### Parameters
 
--   `result`  
--   `args` **...any** 
+*   `result` &#x20;
+*   `args` **...any**&#x20;
 
 ## UsbStallError
 
-[src/error.js:106-111][352]
+[src/error.js:106-111][348]
 
 **Extends UsbError**
 
@@ -1651,11 +1663,11 @@ USB stall error.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## DeviceProtectionError
 
-[src/error.js:116-122][353]
+[src/error.js:116-122][349]
 
 **Extends DeviceError**
 
@@ -1663,12 +1675,12 @@ Device Protection error.
 
 ### Parameters
 
--   `result`  
--   `args` **...any** 
+*   `result` &#x20;
+*   `args` **...any**&#x20;
 
 ## UnsupportedDfuseCommandError
 
-[src/error.js:127-132][354]
+[src/error.js:127-132][350]
 
 **Extends DeviceError**
 
@@ -1676,11 +1688,11 @@ An error reported when the issued DfuSe command is not supported by the device.
 
 ### Parameters
 
--   `args` **...any** 
+*   `args` **...any**&#x20;
 
 ## Gen3Device
 
-[src/gen3-device.js:12-32][355]
+[src/gen3-device.js:12-32][351]
 
 Gen 3 device.
 
@@ -1689,11 +1701,11 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 ### Parameters
 
--   `base`  
+*   `base` &#x20;
 
 ## LinuxDevice
 
-[src/linux-device.js:11-20][356]
+[src/linux-device.js:11-20][352]
 
 **Extends DeviceBase**
 
@@ -1704,57 +1716,57 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 ### getDeviceMode
 
-[src/linux-device.js:17-19][357]
+[src/linux-device.js:17-19][353]
 
 Get the device mode.
 
-Returns **[Promise][242]&lt;[DeviceMode][288]>** 
+Returns **[Promise][243]<[DeviceMode][46]>**&#x20;
 
 ## NetworkStatus
 
-[src/network-device.js:15-18][358]
+[src/network-device.js:15-18][354]
 
 Network status.
 
 ## convertInterfaceAddress
 
-[src/network-device.js:59-66][359]
+[src/network-device.js:59-66][355]
 
 Converts a given interface IP address into a string
 
 ### Parameters
 
--   `ifaceAddr` **[object][235]** Object with address and prefixLength keys
+*   `ifaceAddr` **[object][236]** Object with address and prefixLength keys
 
-Returns **[string][225]** address in ${ip}/${prefixLength} format
+Returns **[string][226]** address in ${ip}/${prefixLength} format
 
 ## convertIpv4Address
 
-[src/network-device.js:74-80][360]
+[src/network-device.js:74-80][356]
 
 Converts an IPv4 to a string
 
 ### Parameters
 
--   `addr` **[object][235]** Object with the IP encoded as int32 in the address key
+*   `addr` **[object][236]** Object with the IP encoded as int32 in the address key
 
-Returns **[string][225]** address in dotted-decimal format
+Returns **[string][226]** address in dotted-decimal format
 
 ## convertIpv6Address
 
-[src/network-device.js:88-94][361]
+[src/network-device.js:88-94][357]
 
 Converts an IPv6 to a string
 
 ### Parameters
 
--   `addr` **[object][235]** Object with the IP encoded as a buffer in the address key
+*   `addr` **[object][236]** Object with the IP encoded as a buffer in the address key
 
-Returns **[string][225]** address in colon-separated format
+Returns **[string][226]** address in colon-separated format
 
 ## NetworkDevice
 
-[src/network-device.js:104-256][362]
+[src/network-device.js:104-256][358]
 
 Network device.
 
@@ -1763,26 +1775,27 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 ### Parameters
 
--   `base`  
+*   `base` &#x20;
 
 ## getDevices
 
-[src/particle-usb.js:24-26][363]
+[src/particle-usb.js:24-26][359]
 
 Enumerate Particle USB devices attached to the host.
 
 ### Parameters
 
--   `options` **[Object][235]** Options.
-    -   `options.types` **[Array][294]&lt;[String][225]>?** Device types (photon, boron, tracker, etc). By default, this
-               function enumerates devices of all platforms supported by the library.
-    -   `options.includeDfu` **[Boolean][244]** Whether to include devices in DFU mode. (optional, default `true`)
+*   `options` **[Object][236]** Options.
 
-Returns **[Promise][242]&lt;[Array][294]&lt;[Device][364]>>** 
+    *   `options.types` **[Array][294]<[String][226]>?** Device types (photon, boron, tracker, etc). By default, this
+        function enumerates devices of all platforms supported by the library.
+    *   `options.includeDfu` **[Boolean][245]** Whether to include devices in DFU mode. (optional, default `true`)
+
+Returns **[Promise][243]<[Array][294]<[Device][56]>>**&#x20;
 
 ## openDeviceById
 
-[src/particle-usb.js:39-41][365]
+[src/particle-usb.js:39-41][360]
 
 Open a Particle USB device with the specified ID.
 
@@ -1791,108 +1804,111 @@ shows the device picker, so it doesn't need to be called from a user gesture.
 
 ### Parameters
 
--   `id` **[String][225]** Device ID.
--   `options` **[Object][235]?** Options (see [DeviceBase#open][366]).
+*   `id` **[String][226]** Device ID.
+*   `options` **[Object][236]?** Options (see [DeviceBase#open][361]).
 
+<!---->
 
--   Throws **[NotFoundError][367]** The device is not attached, or access to it has not been granted.
+*   Throws **[NotFoundError][158]** The device is not attached, or access to it has not been granted.
 
-Returns **[Promise][242]&lt;[Device][364]>** 
+Returns **[Promise][243]<[Device][56]>**&#x20;
 
 ## openNativeUsbDevice
 
-[src/particle-usb.js:50-52][368]
+[src/particle-usb.js:50-52][362]
 
 Open a Particle USB device from a native browser or node USB device handle
 
 ### Parameters
 
--   `nativeUsbDevice` **[Object][235]** A WebUSB (browser) or node-usb USB device
--   `options` **[Object][235]?** Options (see [DeviceBase#open][366]).
+*   `nativeUsbDevice` **[Object][236]** A WebUSB (browser) or node-usb USB device
+*   `options` **[Object][236]?** Options (see [DeviceBase#open][361]).
 
-Returns **[Promise][242]&lt;[Device][364]>** 
+Returns **[Promise][243]<[Device][56]>**&#x20;
 
 ## requestDevice
 
-[src/particle-usb.js:67-69][369]
+[src/particle-usb.js:67-69][363]
 
 Prompt the user to grant access to a Particle USB device. (Web Browser only)
 NOTE: This method must be called from a user gesture (click) in other case the browser will reject the call
 
 ### Parameters
 
--   `options` **[Object][235]?** Options.
-    -   `options.types` **[Array][294]&lt;[String][225]>?** Device types (photon, boron, tracker, etc). By default,
-               the user can pick a device of any platform supported by the library.
-    -   `options.includeDfu` **[Boolean][244]** Whether to include devices in DFU mode. (optional, default `true`)
-    -   `options.id` **[String][225]?** Device ID. If specified, the picker only lists the device with that ID,
-               in whichever mode it is currently in. By default, the user can pick any matching device.
+*   `options` **[Object][236]?** Options.
 
+    *   `options.types` **[Array][294]<[String][226]>?** Device types (photon, boron, tracker, etc). By default,
+        the user can pick a device of any platform supported by the library.
+    *   `options.includeDfu` **[Boolean][245]** Whether to include devices in DFU mode. (optional, default `true`)
+    *   `options.id` **[String][226]?** Device ID. If specified, the picker only lists the device with that ID,
+        in whichever mode it is currently in. By default, the user can pick any matching device.
 
--   Throws **[NotFoundError][367]** The user dismissed the prompt without selecting a device.
--   Throws **[NotAllowedError][370]** Called outside of a browser environment.
+<!---->
 
-Returns **[Promise][242]&lt;[Device][364]>** The device the user has selected.
+*   Throws **[NotFoundError][158]** The user dismissed the prompt without selecting a device.
+*   Throws **[NotAllowedError][160]** Called outside of a browser environment.
+
+Returns **[Promise][243]<[Device][56]>** The device the user has selected.
 
 ## getEdlDevices
 
-[src/particle-usb.js:76-78][371]
+[src/particle-usb.js:76-78][364]
 
 Get devices in Qualcomm EDL mode.
 
-Returns **[Promise][242]&lt;[Array][294]&lt;EdlDevice>>** 
+Returns **[Promise][243]<[Array][294]\<EdlDevice>>**&#x20;
 
 ## fromProtobufEnum
 
-[src/protobuf-util.js:12-47][372]
+[src/protobuf-util.js:12-47][365]
 
 Get an object that maps values from a Protobuf enum value to a string value and vice versa,
 using the provided mapping.
 
 ### Parameters
 
--   `pbEnum` **[Object][235]** Protobuf enum object, imported from @particle/device-os-protobuf
--   `map` **[Object][235]** Object where the keys are application strings and values are Protobuf strings
--   `unknownVal` **[String][225]?** Value to return when the Protobuf value is unknown. Defaults to UNKNOWN
+*   `pbEnum` **[Object][236]** Protobuf enum object, imported from @particle/device-os-protobuf
+*   `map` **[Object][236]** Object where the keys are application strings and values are Protobuf strings
+*   `unknownVal` **[String][226]?** Value to return when the Protobuf value is unknown. Defaults to UNKNOWN
 
-Returns **Readonly&lt;{fromProtobuf: ((function (any): (any | [string][225])) | any), toProtobuf: (function (any): any)}>** Object with toProtobuf and fromProtobuf functions
+Returns **Readonly<{fromProtobuf: ((function (any): (any | [string][226])) | any), toProtobuf: (function (any): any)}>** Object with toProtobuf and fromProtobuf functions
 
 ## extractBits
 
-[src/protobuf-util.js:135-151][373]
+[src/protobuf-util.js:135-151][366]
 
 Checks for each bit in a value and returns an array of strings for each bit that is set
 
 ### Parameters
 
--   `value`  The value to check
--   `mapping`  A mapping created by fromProtobufEnum
+*   `value`  The value to check
+*   `mapping`  A mapping created by fromProtobufEnum
 
-Returns **[Array][294]&lt;[String][225]>** Array of strings for each bit that is set
+Returns **[Array][294]<[String][226]>** Array of strings for each bit that is set
 
 ## Result
 
-[src/result.js:138-141][374]
+[src/result.js:138-141][367]
 
 Request result codes.
 
-Type: [Number][236]
+Type: [Number][237]
 
 ## messageForResultCode
 
-[src/result.js:149-151][375]
+[src/result.js:149-151][368]
 
 Return a message for the result code.
 
 ### Parameters
 
--   `result` **[Number][236]** Result code.
+*   `result` **[Number][237]** Result code.
 
-Returns **[String][225]** Error message.
+Returns **[String][226]** Error message.
 
-## DEVICE_CLASSES
+## DEVICE\_CLASSES
 
-[src/set-device-prototype.js:22-47][376]
+[src/set-device-prototype.js:22-47][369]
 
 This constant has a structure like this:
 //   photon: klass {},
@@ -1903,21 +1919,21 @@ This constant has a structure like this:
 
 ## setDevicePrototype
 
-[src/set-device-prototype.js:58-70][377]
+[src/set-device-prototype.js:58-70][370]
 
 Determines the the class and inheritance hierarchy
 of a Particle USB device based on it's platform characteristics \*
 
 ### Parameters
 
--   `usbDevice` **any** An object with a .type field that is a string like "p1", "argon", "p2", etc
-    						  representing the short name of the device platform.
+*   `usbDevice` **any** An object with a .type field that is a string like "p1", "argon", "p2", etc
+    representing the short name of the device platform.
 
 Returns **any** an instance of a class like WifiDevice, CellularDevice with the correct inheritance hierachy
 
-## 
+##
 
-[src/wifi-device-legacy.js:8-8][378]
+[src/wifi-device-legacy.js:8-8][371]
 
 All of the functionality in this class is deprecated.
 However, it can still be used on Paticle Photon devices running
@@ -1925,31 +1941,31 @@ Device OS systems firmware from 0.8.0 to pre 2.0.0.
 
 ## WifiAntenna
 
-[src/wifi-device-legacy.js:16-20][379]
+[src/wifi-device-legacy.js:16-20][372]
 
 WiFi antenna types.
 
 ## WifiSecurity
 
-[src/wifi-device-legacy.js:25-33][380]
+[src/wifi-device-legacy.js:25-33][373]
 
 WiFi security types.
 
 ## WifiCipher
 
-[src/wifi-device-legacy.js:38-42][381]
+[src/wifi-device-legacy.js:38-42][374]
 
 WiFi cipher types.
 
 ## EapMethod
 
-[src/wifi-device-legacy.js:47-50][382]
+[src/wifi-device-legacy.js:47-50][375]
 
 EAP methods.
 
 ## WifiDeviceLegacy
 
-[src/wifi-device-legacy.js:91-199][383]
+[src/wifi-device-legacy.js:91-199][376]
 
 Wi-Fi device.
 
@@ -1958,19 +1974,19 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 ### Parameters
 
--   `base`  
+*   `base` &#x20;
 
 ## WiFiSecurity
 
-[src/wifi-device.js:12-20][384]
+[src/wifi-device.js:12-20][377]
 
 Wi-Fi security types.
 
-Type: [String][225]
+Type: [String][226]
 
 ## WifiDevice
 
-[src/wifi-device.js:30-235][385]
+[src/wifi-device.js:30-235][378]
 
 Wi-Fi device.
 
@@ -1979,7 +1995,7 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 ### Parameters
 
--   `base`  
+*   `base` &#x20;
 
 [1]: #cellulardevice
 
@@ -2407,346 +2423,332 @@ This class is not meant to be instantiated directly. Use [getDevices][195] and
 
 [213]: #parameters-68
 
-[214]: #wifiantenna
+[214]: #
 
-[215]: #wifisecurity
+[215]: #wifiantenna
 
-[216]: #wificipher
+[216]: #wifisecurity
 
-[217]: #eapmethod
+[217]: #wificipher
 
-[218]: #wifidevicelegacy
+[218]: #eapmethod
 
-[219]: #parameters-69
+[219]: #wifidevicelegacy
 
-[220]: #wifisecurity-1
+[220]: #parameters-69
 
-[221]: #wifidevice
+[221]: #wifisecurity-1
 
-[222]: #parameters-70
+[222]: #wifidevice
 
-[223]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cellular-device.js#L13-L71 "Source code on GitHub"
+[223]: #parameters-70
 
-[224]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cloud-device.js#L13-L22 "Source code on GitHub"
+[224]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cellular-device.js#L13-L71 "Source code on GitHub"
 
-[225]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
+[225]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cloud-device.js#L13-L22 "Source code on GitHub"
 
-[226]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cloud-device.js#L15-L15 "Source code on GitHub"
+[226]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
 
-[227]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cloud-device.js#L17-L17 "Source code on GitHub"
+[227]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cloud-device.js#L15-L15 "Source code on GitHub"
 
-[228]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cloud-device.js#L19-L19 "Source code on GitHub"
+[228]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cloud-device.js#L17-L17 "Source code on GitHub"
 
-[229]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cloud-device.js#L21-L21 "Source code on GitHub"
+[229]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cloud-device.js#L19-L19 "Source code on GitHub"
 
-[230]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cloud-device.js#L29-L34 "Source code on GitHub"
+[230]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cloud-device.js#L21-L21 "Source code on GitHub"
 
-[231]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cloud-device.js#L31-L31 "Source code on GitHub"
+[231]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cloud-device.js#L29-L34 "Source code on GitHub"
 
-[232]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cloud-device.js#L33-L33 "Source code on GitHub"
+[232]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cloud-device.js#L31-L31 "Source code on GitHub"
 
-[233]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/cloud-device.js#L44-L380 "Source code on GitHub"
+[233]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cloud-device.js#L33-L33 "Source code on GitHub"
 
-[234]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/config.js#L31-L33 "Source code on GitHub"
+[234]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/cloud-device.js#L44-L380 "Source code on GitHub"
 
-[235]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
+[235]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/config.js#L31-L33 "Source code on GitHub"
 
-[236]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
+[236]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
 
-[237]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L58-L61 "Source code on GitHub"
+[237]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
 
-[238]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
+[238]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L58-L61 "Source code on GitHub"
 
-[239]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L60-L60 "Source code on GitHub"
+[239]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
 
-[240]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L86-L751 "Source code on GitHub"
+[240]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L60-L60 "Source code on GitHub"
 
-[241]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L121-L175 "Source code on GitHub"
+[241]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L86-L751 "Source code on GitHub"
 
-[242]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise
+[242]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L121-L175 "Source code on GitHub"
 
-[243]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L187-L216 "Source code on GitHub"
+[243]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
-[244]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[244]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L187-L216 "Source code on GitHub"
 
-[245]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L232-L285 "Source code on GitHub"
+[245]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
 
-[246]: https://nodejs.org/api/buffer.html
+[246]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L232-L285 "Source code on GitHub"
 
-[247]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L294-L299 "Source code on GitHub"
+[247]: https://nodejs.org/api/buffer.html
 
-[248]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L304-L306 "Source code on GitHub"
+[248]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L294-L299 "Source code on GitHub"
 
-[249]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L313-L315 "Source code on GitHub"
+[249]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L304-L306 "Source code on GitHub"
 
-[250]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L322-L324 "Source code on GitHub"
+[250]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L313-L315 "Source code on GitHub"
 
-[251]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L329-L331 "Source code on GitHub"
+[251]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L322-L324 "Source code on GitHub"
 
-[252]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L336-L338 "Source code on GitHub"
+[252]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L329-L331 "Source code on GitHub"
 
-[253]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L343-L345 "Source code on GitHub"
+[253]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L336-L338 "Source code on GitHub"
 
-[254]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L350-L352 "Source code on GitHub"
+[254]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L343-L345 "Source code on GitHub"
 
-[255]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L357-L359 "Source code on GitHub"
+[255]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L350-L352 "Source code on GitHub"
 
-[256]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L364-L366 "Source code on GitHub"
+[256]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L357-L359 "Source code on GitHub"
 
-[257]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device-base.js#L371-L373 "Source code on GitHub"
+[257]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L364-L366 "Source code on GitHub"
 
-[258]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L14-L14 "Source code on GitHub"
+[258]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device-base.js#L371-L373 "Source code on GitHub"
 
-[259]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L16-L16 "Source code on GitHub"
+[259]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L14-L14 "Source code on GitHub"
 
-[260]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L18-L18 "Source code on GitHub"
+[260]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L16-L16 "Source code on GitHub"
 
-[261]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L20-L20 "Source code on GitHub"
+[261]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L18-L18 "Source code on GitHub"
 
-[262]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L22-L22 "Source code on GitHub"
+[262]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L20-L20 "Source code on GitHub"
 
-[263]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L24-L24 "Source code on GitHub"
+[263]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L22-L22 "Source code on GitHub"
 
-[264]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L32-L43 "Source code on GitHub"
+[264]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L24-L24 "Source code on GitHub"
 
-[265]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L50-L55 "Source code on GitHub"
+[265]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L32-L43 "Source code on GitHub"
 
-[266]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L74-L85 "Source code on GitHub"
+[266]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L50-L55 "Source code on GitHub"
 
-[267]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L92-L97 "Source code on GitHub"
+[267]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L74-L85 "Source code on GitHub"
 
-[268]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L94-L94 "Source code on GitHub"
+[268]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L92-L97 "Source code on GitHub"
 
-[269]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L96-L96 "Source code on GitHub"
+[269]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L94-L94 "Source code on GitHub"
 
-[270]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L104-L117 "Source code on GitHub"
+[270]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L96-L96 "Source code on GitHub"
 
-[271]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L106-L106 "Source code on GitHub"
+[271]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L104-L117 "Source code on GitHub"
 
-[272]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L108-L108 "Source code on GitHub"
+[272]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L106-L106 "Source code on GitHub"
 
-[273]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L110-L110 "Source code on GitHub"
+[273]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L108-L108 "Source code on GitHub"
 
-[274]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L112-L112 "Source code on GitHub"
+[274]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L110-L110 "Source code on GitHub"
 
-[275]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L114-L114 "Source code on GitHub"
+[275]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L112-L112 "Source code on GitHub"
 
-[276]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L116-L116 "Source code on GitHub"
+[276]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L114-L114 "Source code on GitHub"
 
-[277]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L166-L1273 "Source code on GitHub"
+[277]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L116-L116 "Source code on GitHub"
 
-[278]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L178-L185 "Source code on GitHub"
+[278]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L166-L1273 "Source code on GitHub"
 
-[279]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L198-L205 "Source code on GitHub"
+[279]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L178-L185 "Source code on GitHub"
 
-[280]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L225-L239 "Source code on GitHub"
+[280]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L198-L205 "Source code on GitHub"
 
-[281]: #devicebaseclose
+[281]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L225-L239 "Source code on GitHub"
 
-[282]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L255-L257 "Source code on GitHub"
+[282]: #devicebaseclose
 
-[283]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L276-L298 "Source code on GitHub"
+[283]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L255-L257 "Source code on GitHub"
 
-[284]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L315-L320 "Source code on GitHub"
+[284]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L276-L298 "Source code on GitHub"
 
-[285]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L333-L357 "Source code on GitHub"
+[285]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L315-L320 "Source code on GitHub"
 
-[286]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L370-L372 "Source code on GitHub"
+[286]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L333-L357 "Source code on GitHub"
 
-[287]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L385-L388 "Source code on GitHub"
+[287]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L370-L372 "Source code on GitHub"
 
-[288]: #devicemode
+[288]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L385-L388 "Source code on GitHub"
 
-[289]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L401-L403 "Source code on GitHub"
+[289]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L401-L403 "Source code on GitHub"
 
-[290]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L416-L418 "Source code on GitHub"
+[290]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L416-L418 "Source code on GitHub"
 
-[291]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L433-L460 "Source code on GitHub"
+[291]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L433-L460 "Source code on GitHub"
 
-[292]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L475-L489 "Source code on GitHub"
+[292]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L475-L489 "Source code on GitHub"
 
-[293]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L500-L525 "Source code on GitHub"
+[293]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L500-L525 "Source code on GitHub"
 
 [294]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
 
-[295]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L538-L599 "Source code on GitHub"
+[295]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L538-L599 "Source code on GitHub"
 
-[296]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L612-L614 "Source code on GitHub"
+[296]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L612-L614 "Source code on GitHub"
 
-[297]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L628-L635 "Source code on GitHub"
+[297]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L628-L635 "Source code on GitHub"
 
-[298]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L648-L659 "Source code on GitHub"
+[298]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L648-L659 "Source code on GitHub"
 
-[299]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L674-L681 "Source code on GitHub"
+[299]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L674-L681 "Source code on GitHub"
 
-[300]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L696-L703 "Source code on GitHub"
+[300]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L696-L703 "Source code on GitHub"
 
-[301]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L716-L723 "Source code on GitHub"
+[301]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L716-L723 "Source code on GitHub"
 
-[302]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L738-L745 "Source code on GitHub"
+[302]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L738-L745 "Source code on GitHub"
 
-[303]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L760-L767 "Source code on GitHub"
+[303]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L760-L767 "Source code on GitHub"
 
-[304]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L780-L787 "Source code on GitHub"
+[304]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L780-L787 "Source code on GitHub"
 
-[305]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L800-L807 "Source code on GitHub"
+[305]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L800-L807 "Source code on GitHub"
 
-[306]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L824-L879 "Source code on GitHub"
+[306]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L824-L879 "Source code on GitHub"
 
-[307]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L891-L893 "Source code on GitHub"
+[307]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L891-L893 "Source code on GitHub"
 
-[308]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L903-L908 "Source code on GitHub"
+[308]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L903-L908 "Source code on GitHub"
 
-[309]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L928-L980 "Source code on GitHub"
+[309]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L928-L980 "Source code on GitHub"
 
-[310]: #unprotectdeviceresult
+[310]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L993-L1004 "Source code on GitHub"
 
-[311]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L993-L1004 "Source code on GitHub"
+[311]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L1030-L1044 "Source code on GitHub"
 
-[312]: #getprotectionstateresult
+[312]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L1061-L1066 "Source code on GitHub"
 
-[313]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L1030-L1044 "Source code on GitHub"
+[313]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L1076-L1099 "Source code on GitHub"
 
-[314]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L1061-L1066 "Source code on GitHub"
+[314]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L910-L916 "Source code on GitHub"
 
-[315]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L1076-L1099 "Source code on GitHub"
+[315]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.js#L982-L986 "Source code on GitHub"
 
-[316]: #requesterror
+[316]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/device.test.js#L7-L7 "Source code on GitHub"
 
-[317]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L910-L916 "Source code on GitHub"
+[317]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L26-L31 "Source code on GitHub"
 
-[318]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.js#L982-L986 "Source code on GitHub"
+[318]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L129-L137 "Source code on GitHub"
 
-[319]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/device.test.js#L7-L7 "Source code on GitHub"
+[319]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L168-L176 "Source code on GitHub"
 
-[320]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L26-L31 "Source code on GitHub"
+[320]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L183-L187 "Source code on GitHub"
 
-[321]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L129-L137 "Source code on GitHub"
+[321]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L194-L205 "Source code on GitHub"
 
-[322]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L168-L176 "Source code on GitHub"
+[322]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L212-L219 "Source code on GitHub"
 
-[323]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L183-L187 "Source code on GitHub"
+[323]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L226-L230 "Source code on GitHub"
 
-[324]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L194-L205 "Source code on GitHub"
+[324]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L238-L259 "Source code on GitHub"
 
-[325]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L212-L219 "Source code on GitHub"
+[325]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L267-L302 "Source code on GitHub"
 
-[326]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L226-L230 "Source code on GitHub"
+[326]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L315-L386 "Source code on GitHub"
 
-[327]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L238-L259 "Source code on GitHub"
+[327]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L426-L434 "Source code on GitHub"
 
-[328]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L267-L302 "Source code on GitHub"
+[328]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L463-L499 "Source code on GitHub"
 
-[329]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L315-L386 "Source code on GitHub"
+[329]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L507-L523 "Source code on GitHub"
 
-[330]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L426-L434 "Source code on GitHub"
+[330]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L528-L536 "Source code on GitHub"
 
-[331]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L463-L499 "Source code on GitHub"
+[331]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L544-L586 "Source code on GitHub"
 
-[332]: #dfuerror
+[332]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L596-L633 "Source code on GitHub"
 
-[333]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L507-L523 "Source code on GitHub"
+[333]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L641-L653 "Source code on GitHub"
 
-[334]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L528-L536 "Source code on GitHub"
+[334]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L662-L673 "Source code on GitHub"
 
-[335]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L544-L586 "Source code on GitHub"
+[335]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L682-L693 "Source code on GitHub"
 
-[336]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L596-L633 "Source code on GitHub"
+[336]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/dfu.js#L703-L741 "Source code on GitHub"
 
-[337]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L641-L653 "Source code on GitHub"
+[337]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error
 
-[338]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L662-L673 "Source code on GitHub"
+[338]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L5-L10 "Source code on GitHub"
 
-[339]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L682-L693 "Source code on GitHub"
+[339]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L15-L20 "Source code on GitHub"
 
-[340]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/dfu.js#L703-L741 "Source code on GitHub"
+[340]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L25-L30 "Source code on GitHub"
 
-[341]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error
+[341]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L35-L40 "Source code on GitHub"
 
-[342]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L5-L10 "Source code on GitHub"
+[342]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L45-L50 "Source code on GitHub"
 
-[343]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L15-L20 "Source code on GitHub"
+[343]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L55-L60 "Source code on GitHub"
 
-[344]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L25-L30 "Source code on GitHub"
+[344]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L65-L70 "Source code on GitHub"
 
-[345]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L35-L40 "Source code on GitHub"
+[345]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L75-L80 "Source code on GitHub"
 
-[346]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L45-L50 "Source code on GitHub"
+[346]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L85-L90 "Source code on GitHub"
 
-[347]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L55-L60 "Source code on GitHub"
+[347]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L95-L101 "Source code on GitHub"
 
-[348]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L65-L70 "Source code on GitHub"
+[348]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L106-L111 "Source code on GitHub"
 
-[349]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L75-L80 "Source code on GitHub"
+[349]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L116-L122 "Source code on GitHub"
 
-[350]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L85-L90 "Source code on GitHub"
+[350]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/error.js#L127-L132 "Source code on GitHub"
 
-[351]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L95-L101 "Source code on GitHub"
+[351]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/gen3-device.js#L12-L32 "Source code on GitHub"
 
-[352]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L106-L111 "Source code on GitHub"
+[352]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/linux-device.js#L11-L20 "Source code on GitHub"
 
-[353]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L116-L122 "Source code on GitHub"
+[353]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/linux-device.js#L17-L19 "Source code on GitHub"
 
-[354]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/error.js#L127-L132 "Source code on GitHub"
+[354]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/network-device.js#L15-L18 "Source code on GitHub"
 
-[355]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/gen3-device.js#L12-L32 "Source code on GitHub"
+[355]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/network-device.js#L59-L66 "Source code on GitHub"
 
-[356]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/linux-device.js#L11-L20 "Source code on GitHub"
+[356]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/network-device.js#L74-L80 "Source code on GitHub"
 
-[357]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/linux-device.js#L17-L19 "Source code on GitHub"
+[357]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/network-device.js#L88-L94 "Source code on GitHub"
 
-[358]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/network-device.js#L15-L18 "Source code on GitHub"
+[358]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/network-device.js#L104-L256 "Source code on GitHub"
 
-[359]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/network-device.js#L59-L66 "Source code on GitHub"
+[359]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/particle-usb.js#L24-L26 "Source code on GitHub"
 
-[360]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/network-device.js#L74-L80 "Source code on GitHub"
+[360]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/particle-usb.js#L39-L41 "Source code on GitHub"
 
-[361]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/network-device.js#L88-L94 "Source code on GitHub"
+[361]: #devicebaseopen
 
-[362]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/network-device.js#L104-L256 "Source code on GitHub"
+[362]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/particle-usb.js#L50-L52 "Source code on GitHub"
 
-[363]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/particle-usb.js#L24-L26 "Source code on GitHub"
+[363]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/particle-usb.js#L67-L69 "Source code on GitHub"
 
-[364]: #device
+[364]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/particle-usb.js#L76-L78 "Source code on GitHub"
 
-[365]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/particle-usb.js#L39-L41 "Source code on GitHub"
+[365]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/protobuf-util.js#L12-L47 "Source code on GitHub"
 
-[366]: #devicebaseopen
+[366]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/protobuf-util.js#L135-L151 "Source code on GitHub"
 
-[367]: #notfounderror
+[367]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/result.js#L138-L141 "Source code on GitHub"
 
-[368]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/particle-usb.js#L50-L52 "Source code on GitHub"
+[368]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/result.js#L149-L151 "Source code on GitHub"
 
-[369]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/particle-usb.js#L67-L69 "Source code on GitHub"
+[369]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/set-device-prototype.js#L22-L47 "Source code on GitHub"
 
-[370]: #notallowederror
+[370]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/set-device-prototype.js#L58-L70 "Source code on GitHub"
 
-[371]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/particle-usb.js#L76-L78 "Source code on GitHub"
+[371]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/wifi-device-legacy.js#L8-L8 "Source code on GitHub"
 
-[372]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/protobuf-util.js#L12-L47 "Source code on GitHub"
+[372]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/wifi-device-legacy.js#L16-L20 "Source code on GitHub"
 
-[373]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/protobuf-util.js#L135-L151 "Source code on GitHub"
+[373]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/wifi-device-legacy.js#L25-L33 "Source code on GitHub"
 
-[374]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/result.js#L138-L141 "Source code on GitHub"
+[374]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/wifi-device-legacy.js#L38-L42 "Source code on GitHub"
 
-[375]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/result.js#L149-L151 "Source code on GitHub"
+[375]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/wifi-device-legacy.js#L47-L50 "Source code on GitHub"
 
-[376]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/set-device-prototype.js#L22-L47 "Source code on GitHub"
+[376]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/wifi-device-legacy.js#L91-L199 "Source code on GitHub"
 
-[377]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/set-device-prototype.js#L58-L70 "Source code on GitHub"
+[377]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/wifi-device.js#L12-L20 "Source code on GitHub"
 
-[378]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/wifi-device-legacy.js#L8-L8 "Source code on GitHub"
-
-[379]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/wifi-device-legacy.js#L16-L20 "Source code on GitHub"
-
-[380]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/wifi-device-legacy.js#L25-L33 "Source code on GitHub"
-
-[381]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/wifi-device-legacy.js#L38-L42 "Source code on GitHub"
-
-[382]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/wifi-device-legacy.js#L47-L50 "Source code on GitHub"
-
-[383]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/wifi-device-legacy.js#L91-L199 "Source code on GitHub"
-
-[384]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/wifi-device.js#L12-L20 "Source code on GitHub"
-
-[385]: https://github.com/particle-iot/particle-usb/blob/0db8a4a35de2ab81a56fca491f3a3f58476af759/src/wifi-device.js#L30-L235 "Source code on GitHub"
+[378]: https://github.com/particle-iot/particle-usb/blob/06ed16a1427e83f8c4e07c95cf65ea029c80e9b0/src/wifi-device.js#L30-L235 "Source code on GitHub"
